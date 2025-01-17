@@ -1,0 +1,12 @@
+Algoritmo NúmerosParImpar;
+Variáveis n1: inteiro;
+Início
+    Escrever("Introduza um número: ");
+    Ler(n1);
+
+    Se((n1 % 2) == 0)Então
+        Escrever("O seu número é Par!");
+    Senão
+        Escrever("O seu número é Impar!");
+    Fim de Se
+Fim
