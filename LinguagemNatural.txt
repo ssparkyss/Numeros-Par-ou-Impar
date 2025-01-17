@@ -1,0 +1,8 @@
+1-Início;
+2-Apresentar no ecrã "Introduza um número: ";
+3-Ler o número (n1);
+4-Se o resto da divisão de (n1) por 2 for 0 saltar para passo 6;
+5-Senão saltar para passo 7;
+6-Escrever no ecrã "O seu número é Par!" depois pular para passo 10;
+7-Escrever no ecrã "O seu número é Impar!";
+8-Fim
